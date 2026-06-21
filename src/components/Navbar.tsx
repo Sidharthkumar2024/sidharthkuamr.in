@@ -8,7 +8,11 @@ import "./styles/Navbar.css";
 gsap.registerPlugin(ScrollSmoother, ScrollTrigger);
 export let smoother: ScrollSmoother;
 
-const Navbar = () => {
+interface NavbarProps {
+  onSmootherInit?: () => void;
+}
+
+const Navbar = ({ onSmootherInit }: NavbarProps) => {
   useEffect(() => {
     smoother = ScrollSmoother.create({
       wrapper: "#smooth-wrapper",
@@ -22,6 +26,10 @@ const Navbar = () => {
 
     smoother.scrollTop(0);
     smoother.paused(true);
+
+    if (onSmootherInit) {
+      onSmootherInit();
+    }
 
     let links = document.querySelectorAll(".header ul a");
     links.forEach((elem) => {
@@ -43,14 +51,14 @@ const Navbar = () => {
     <>
       <div className="header">
         <a href="/#" className="navbar-title" data-cursor="disable">
-          Logo
+          Sidharth Kumar
         </a>
         <a
-          href="mailto:example@mail.com"
+          href="mailto:sidharthkumar2028@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
         >
-          example@mail.com
+          sidharthkumar2028@gmail.com
         </a>
         <ul>
           <li>

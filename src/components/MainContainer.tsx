@@ -16,6 +16,7 @@ const MainContainer = ({ children }: PropsWithChildren) => {
   const [isDesktopView, setIsDesktopView] = useState<boolean>(
     window.innerWidth > 1024
   );
+  const [isSmootherReady, setIsSmootherReady] = useState<boolean>(false);
 
   useEffect(() => {
     const resizeHandler = () => {
@@ -32,23 +33,27 @@ const MainContainer = ({ children }: PropsWithChildren) => {
   return (
     <div className="container-main">
       <Cursor />
-      <Navbar />
+      <Navbar onSmootherInit={() => setIsSmootherReady(true)} />
       <SocialIcons />
       {isDesktopView && children}
       <div id="smooth-wrapper">
         <div id="smooth-content">
           <div className="container-main">
-            <Landing>{!isDesktopView && children}</Landing>
-            <About />
-            <WhatIDo />
-            <Career />
-            <Work />
-            {isDesktopView && (
-              <Suspense fallback={<div>Loading....</div>}>
-                <TechStack />
-              </Suspense>
+            {isSmootherReady && (
+              <>
+                <Landing>{!isDesktopView && children}</Landing>
+                <About />
+                <WhatIDo />
+                <Career />
+                <Work />
+                {isDesktopView && (
+                  <Suspense fallback={<div>Loading....</div>}>
+                    <TechStack />
+                  </Suspense>
+                )}
+                <Contact />
+              </>
             )}
-            <Contact />
           </div>
         </div>
       </div>

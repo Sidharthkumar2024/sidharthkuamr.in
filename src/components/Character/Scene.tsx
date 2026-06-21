@@ -23,8 +23,10 @@ const Scene = () => {
   useEffect(() => {
     if (canvasDiv.current) {
       let rect = canvasDiv.current.getBoundingClientRect();
-      let container = { width: rect.width, height: rect.height };
-      const aspect = container.width / container.height;
+      let width = rect.width || 300;
+      let height = rect.height || 300;
+      let container = { width, height };
+      const aspect = width / height;
       const scene = sceneRef.current;
 
       const renderer = new THREE.WebGLRenderer({
