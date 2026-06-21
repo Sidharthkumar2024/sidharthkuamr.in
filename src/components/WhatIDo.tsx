@@ -87,24 +87,22 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>DEVELOP</h3>
+              <h3>PLANNING</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae.
+                Planning scalable SaaS architecture, business models, and detailed product roadmaps. Specializing in admin panels, portals, and comprehensive project documentation to transform ideas into structured digital products.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">JavaScript</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">Three.js</div>
-                <div className="what-tags">React</div>
-                <div className="what-tags">Css</div>
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">Next.js</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">PHP</div>
-                <div className="what-tags">MySql</div>
+                <div className="what-tags">SaaS Architecture</div>
+                <div className="what-tags">Roadmap Planning</div>
+                <div className="what-tags">Admin Panels</div>
+                <div className="what-tags">Customer Portals</div>
+                <div className="what-tags">Partner Portals</div>
+                <div className="what-tags">White-Label Systems</div>
+                <div className="what-tags">Feature Specs</div>
+                <div className="what-tags">Pricing Strategy</div>
+                <div className="what-tags">Startup Validation</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -128,22 +126,22 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>DESIGN</h3>
+              <h3>AUTOMATION</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae
+                Designing AI-driven automation workflows and result-oriented digital marketing strategies. Expert in lead generation, WhatsApp API platforms, Google Business Profile automation, and Meta/Google Ads.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Blender</div>
-                <div className="what-tags">Zbrush</div>
-                <div className="what-tags">UI Design</div>
-                <div className="what-tags">Motion</div>
-                <div className="what-tags">Rigging</div>
-                <div className="what-tags">3D Animation</div>
-                <div className="what-tags">Character Design</div>
-                <div className="what-tags">Modelling</div>
+                <div className="what-tags">AI Chatbots</div>
+                <div className="what-tags">WhatsApp Automation</div>
+                <div className="what-tags">CRM Systems</div>
+                <div className="what-tags">GMB Automation</div>
+                <div className="what-tags">Local SEO</div>
+                <div className="what-tags">Lead Generation</div>
+                <div className="what-tags">Meta Ads</div>
+                <div className="what-tags">Google Ads</div>
+                <div className="what-tags">Sales Pipelines</div>
               </div>
               <div className="what-arrow"></div>
             </div>

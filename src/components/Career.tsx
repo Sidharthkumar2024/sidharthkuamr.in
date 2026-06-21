@@ -15,43 +15,37 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Ex-Founder</h4>
+                <h5>Hexbytes</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2023-2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Handled 100+ clients across multiple business categories, building websites, apps, CRM systems, admin panels, and WhatsApp API automation products. Managed project scopes, client onboarding, and digital marketing.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>SaaS & Growth Planner</h4>
+                <h5>Freelance & Consulting</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Consulting with startups and agencies to plan digital product architecture, design customer/partner portals, integrate CRMs, setup WhatsApp campaigns, and automate business processes.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>B.Tech CSE Student</h4>
+                <h5>Engineering University</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Undergraduate student focusing on Computer Science and Engineering, building knowledge in software systems, AI automation workflows, database design, and modern app architecture.
             </p>
           </div>
         </div>

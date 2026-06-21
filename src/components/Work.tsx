@@ -6,12 +6,58 @@ import { useGSAP } from "@gsap/react";
 
 gsap.registerPlugin(useGSAP);
 
+const projects = [
+  {
+    title: "WhatsApp AI SaaS Platform",
+    category: "AI & SaaS Platform",
+    tools: "Official WhatsApp API, Reseller Billing, AI Chatbot Builder, Multi-user Roles",
+    image: "/images/project_whatsapp.png",
+  },
+  {
+    title: "AdGrowly",
+    category: "Ads & GBP Automation",
+    tools: "Meta & Google Ads API, GMB Automation, AI Review Replies, Local SEO Builder",
+    image: "/images/project_adgrowly.png",
+  },
+  {
+    title: "Nexadly",
+    category: "Agency Concept",
+    tools: "Digital Service Architecture, CRM Setup, Lead Generation Systems",
+    image: "/images/project_nexadly.png",
+  },
+  {
+    title: "CRM & Lead System",
+    category: "Business CRM",
+    tools: "Kanban Pipelines, Follow-up Reminders, WhatsApp Broadcasts, Appointment Booking",
+    image: "/images/project_crm.png",
+  },
+  {
+    title: "GMB Automation SaaS",
+    category: "Local Marketing",
+    tools: "Auto-post Engine, AI Caption/Image Generator, Review Auto-responder",
+    image: "/images/project_gmb.png",
+  },
+  {
+    title: "Landing Page Builder",
+    category: "SaaS Utilities",
+    tools: "Drag-and-drop Visual Editor, Custom Domains, WhatsApp CTA Hooks, Form Handlers",
+    image: "/images/project_landing.png",
+  },
+  {
+    title: "AI Chatbot Builder",
+    category: "AI & Automation",
+    tools: "No-code Flow Builder, AI Intent Matching, Lead Capture, Human Handover",
+    image: "/images/project_chatbot.png",
+  },
+];
+
 const Work = () => {
   useGSAP(() => {
   let translateX: number = 0;
 
   function setTranslateX() {
     const box = document.getElementsByClassName("work-box");
+    if (!box.length) return;
     const rectLeft = document
       .querySelector(".work-container")!
       .getBoundingClientRect().left;
@@ -53,21 +99,21 @@ const Work = () => {
           My <span>Work</span>
         </h2>
         <div className="work-flex">
-          {[...Array(6)].map((_value, index) => (
+          {projects.map((project, index) => (
             <div className="work-box" key={index}>
               <div className="work-info">
                 <div className="work-title">
                   <h3>0{index + 1}</h3>
 
                   <div>
-                    <h4>Project Name</h4>
-                    <p>Category</p>
+                    <h4>{project.title}</h4>
+                    <p>{project.category}</p>
                   </div>
                 </div>
                 <h4>Tools and features</h4>
-                <p>Javascript, TypeScript, React, Threejs</p>
+                <p>{project.tools}</p>
               </div>
-              <WorkImage image="/images/placeholder.webp" alt="" />
+              <WorkImage image={project.image} alt={project.title} />
             </div>
           ))}
         </div>
